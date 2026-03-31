@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437138352663",
+    "project_id": "auramarket-89dda",
+    "storage_bucket": "auramarket-89dda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437138352663:android:59b47312b87b2c12780a52",
+        "android_client_info": {
+          "package_name": "com.example.raktarkezeloappp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsu5bhEthMP6nvC_4rW4HB9mU-Uqqhdts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
